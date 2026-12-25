@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FNLC-Meilensteinportal (Prototyp)</title>
+<meta name="claude:search" content="Klickbarer Prototyp für Förderungen mit nicht mit Kosten verknüpfter Finanzierung (FNLC): Antrag stellen, bearbeiten, Meilensteine nachweisen, im Vier-Augen-Prinzip freigeben und abrechnen. Alle Daten sind erfunden und bleiben im Browser.">
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--fg:#1b1f27;--mut:#5d6676;--line:#dde1e8;--acc:#1f4fa3;--ok:#1d7a46;--warn:#9a6200;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#14171d;--card:#1d222b;--fg:#e8ebf0;--mut:#9aa3b2;--line:#333a47;--acc:#7ea8f0;--ok:#5fc48c;--warn:#e0ab4c;--bad:#f08a83}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:16px}h1{font-size:1.35rem;margin:8px 0}h2{font-size:1.1rem;margin:24px 0 8px}h3{font-size:1rem;margin:0 0 4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:10px 0}
+.mut{color:var(--mut);font-size:.87rem}nav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:7px;padding:6px 12px;cursor:pointer}
+button.p,button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--card)}
+input,select,textarea{font:inherit;width:100%;padding:7px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--fg)}
+label{display:block;margin:8px 0;font-size:.9rem}label.c{display:flex;gap:8px}label.c input{width:auto}
+.tag{display:inline-block;border:1px solid currentColor;border-radius:99px;padding:0 9px;font-size:.8rem;color:var(--mut)}.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.87rem}th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}#msg{color:var(--bad);min-height:1.5em}
+</style></head><body><main>
+<h1>FNLC-Meilensteinportal <span class="tag warn">Prototyp · erfundene Daten</span></h1>
+<p class="mut">Gezahlt wird für erreichte Ergebnisse, nicht für nachgewiesene Kosten. Oben die Rolle wechseln und einen Vorgang durchspielen.</p>
+<nav id="roles"></nav><nav id="tabs"></nav><div id="msg" role="status"></div><div id="view"></div>
+</main>
+<script>
+const KEY='fnlc-v1';
+const ROLES={bg:'Antragsteller',sb:'Sachbearbeitung',zp:'Zweitprüfung',vb:'Verwaltungsbehörde'};
+const eur=n=>n.toLocaleString('de-DE',{style:'currency',currency:'EUR'});
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ms=(t,target,unit,amount,mode,due)=>({t,target,unit,amount,mode,due,status:'offen',value:'',file:'',hash:'',note:''});
+const seed=()=>({next:2,log:[],cases:[{id:'V-001',org:'Beispiel Bildungswerk e. V.',title:'Qualifizierung für digitale Berufe',scheme:'DEMO-FNLC-01',status:'eingereicht',ms:[
+ ms('Teilnehmende haben die Qualifizierung begonnen',40,'Personen',40000,'voll','2027-03-31'),
+ ms('Teilnehmende mit anerkanntem Abschluss',30,'Personen',90000,'einheit','2027-12-31')]}]});
+let S=seed();try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
+let ui={role:'bg',tab:'v',drafts:{}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const log=(id,what)=>S.log.push({at:new Date().toISOString(),who:ROLES[ui.role],id,what});
+const payable=m=>m.mode==='voll'?(+m.value>=m.target?m.amount:0):Math.round(Math.min(+m.value,m.target)*m.amount/m.target*100)/100;
+const MST={offen:'offen',nachweis:'Nachweis eingereicht',geprueft:'geprüft, wartet auf Zweitprüfung',frei:'freigegeben',abgerechnet:'abgerechnet'};
+const d=(k,def='')=>esc(ui.drafts[k]??def);
+const field=(k,label,type='text')=>`<label>${label}<input data-k="${k}" type="${type}" value="${d(k)}"></label>`;
+const check=(k,label)=>`<label class="c"><input data-k="${k}" type="checkbox" ${ui.drafts[k]?'checked':''}>${label}</label>`;
+const btn=(a,label,id,i,p)=>`<button ${p?'class="p"':''} data-a="${a}" data-id="${id||''}" data-i="${i??''}">${label}</button>`;
+
+function msCard(c,m,i){
+ const k=c.id+'-'+i,R=ui.role;let act='';
+ if(c.status==='bewilligt'&&R==='bg'&&m.status==='offen')act=field(k+'v','Erreichter Wert ('+esc(m.unit)+')','number')+`<label>Nachweisdatei (nur Name und Prüfsumme werden gespeichert)<input type="file" data-file="${k}"></label><p class="mut">${d(k+'f')}</p>`+btn('proof','Nachweis einreichen',c.id,i,1);
+ if(R==='sb'&&m.status==='nachweis')act=check(k+'c1','Nachweis belegt den gemeldeten Wert')+check(k+'c2','Bedingung des Meilensteins ist erfüllt, Frist beachtet')+check(k+'c3','Keine Hinweise auf Doppelfinanzierung')+field(k+'n','Vermerk / Begründung')+'<div class="row">'+btn('check','Als geprüft weiterleiten',c.id,i,1)+btn('back','Zurück an Antragsteller',c.id,i)+'</div>';
+ if(R==='zp'&&m.status==='geprueft')act=field(k+'n','Vermerk / Begründung')+'<div class="row">'+btn('release','Freigeben',c.id,i,1)+btn('back','Zurück an Antragsteller',c.id,i)+'</div>';
+ const cls=['frei','abgerechnet'].includes(m.status)?'ok':m.status==='offen'?'':'warn';
+ return `<div class="card"><h3>Meilenstein ${i+1}: ${esc(m.t)}</h3><span class="tag ${cls}">${MST[m.status]}</span>
+ <p>Ziel ${m.target} ${esc(m.unit)} bis ${esc(m.due.split('-').reverse().join('.'))} · ${eur(m.amount)} · ${m.mode==='voll'?'nur bei voller Zielerreichung':'anteilig je Einheit'}</p>
+ ${m.value!==''?`<p class="mut">Gemeldet: ${esc(m.value)} · Datei: ${esc(m.file)} · SHA-256 ${esc(m.hash.slice(0,16))}… · zahlbar: <b>${eur(payable(m))}</b></p>`:''}${m.note?`<p class="mut">Vermerk: ${esc(m.note)}</p>`:''}${act}</div>`;
+}
+function caseCard(c){
+ let act='';
+ if(ui.role==='sb'&&c.status==='eingereicht')act=check(c.id+'e','Förderfähigkeit und Auswahlkriterien geprüft')+check(c.id+'s','Vorhaben ist von der genannten Art.-95-Regelung erfasst')+'<div class="row">'+btn('propose','Zur Bewilligung vorschlagen',c.id,'',1)+btn('reject','Ablehnen',c.id)+'</div>';
+ if(ui.role==='zp'&&c.status==='vorgeschlagen')act='<div class="row">'+btn('approve','Bewilligen',c.id,'',1)+btn('reject','Ablehnen',c.id)+'</div>';
+ return `<h2>${c.id} · ${esc(c.title)}</h2><div class="card">${esc(c.org)} · Regelung ${esc(c.scheme)} · <span class="tag">${c.status}</span>${act}</div>${c.ms.map((m,i)=>msCard(c,m,i)).join('')}`;
+}
+function form(){
+ return `<h2>Neuer Antrag</h2><div class="card">${field('org','Organisation')}${field('title','Titel des Vorhabens')}${field('scheme','Referenz der Art.-95-Regelung (Pflicht)')}
+ ${field('m','Meilenstein: welches Ergebnis?')}${field('target','Zielwert','number')}${field('unit','Einheit, z. B. Personen')}${field('amount','Betrag in Euro','number')}${field('due','Frist','date')}
+ <label>Auszahlung<select data-k="mode"><option value="voll">nur bei voller Zielerreichung</option><option value="einheit" ${ui.drafts.mode==='einheit'?'selected':''}>anteilig je Einheit</option></select></label>${btn('apply','Antrag einreichen','','',1)}</div>`;
+}
+function billing(){
+ const rows=S.cases.flatMap(c=>c.ms.map((m,i)=>({c,m,i}))).filter(x=>['frei','abgerechnet'].includes(x.m.status));
+ const sum=s=>rows.filter(x=>x.m.status===s).reduce((a,x)=>a+payable(x.m),0);
+ return `<h2>Abrechnung</h2><div class="card">Freigegeben, noch nicht abgerechnet: <b>${eur(sum('frei'))}</b><br>Bereits abgerechnet: <b>${eur(sum('abgerechnet'))}</b>
+ <div class="scroll"><table><tr><th>Vorgang</th><th>Meilenstein</th><th>Betrag</th><th>Stand</th></tr>${rows.map(x=>`<tr><td>${x.c.id}</td><td>${x.i+1}. ${esc(x.m.t)}</td><td>${eur(payable(x.m))}</td><td>${MST[x.m.status]}</td></tr>`).join('')||'<tr><td colspan=4>Noch nichts freigegeben.</td></tr>'}</table></div>
+ ${ui.role==='vb'?'<div class="row">'+btn('bill','Freigegebene abrechnen','','',1)+'</div>':'<p class="mut">Abrechnen kann die Verwaltungsbehörde.</p>'}</div>`;
+}
+function trail(){return `<h2>Prüfpfad</h2><div class="card scroll"><table><tr><th>Zeit</th><th>Rolle</th><th>Vorgang</th><th>Aktion</th></tr>${S.log.slice().reverse().map(l=>`<tr><td>${new Date(l.at).toLocaleString('de-DE')}</td><td>${l.who}</td><td>${l.id}</td><td>${esc(l.what)}</td></tr>`).join('')||'<tr><td colspan=4>Noch keine Einträge.</td></tr>'}</table></div>`}
+function render(){
+ const nav=(el,o,key)=>document.getElementById(el).innerHTML=Object.entries(o).map(([k,v])=>`<button data-${key}="${k}" aria-pressed="${ui[key]===k}">${v}</button>`).join('');
+ nav('roles',ROLES,'role');nav('tabs',{v:'Vorgänge',a:'Abrechnung',p:'Prüfpfad'},'tab');
+ document.getElementById('view').innerHTML=ui.tab==='a'?billing():ui.tab==='p'?trail():(ui.role==='bg'?form():'')+S.cases.map(caseCard).join('')+(ui.role==='bg'?'<div class="row">'+btn('reset','Demo zurücksetzen')+'</div>':'');
+}
+const say=t=>document.getElementById('msg').textContent=t;
+const A={
+ apply(){const f=ui.drafts,need=['org','title','scheme','m','target','unit','amount','due'];
+  if(need.some(k=>!String(f[k]??'').trim())||!(+f.target>0)||!(+f.amount>0))return 'Bitte alle Felder ausfüllen; Zielwert und Betrag müssen größer als 0 sein.';
+  const id='V-'+String(S.next++).padStart(3,'0');S.cases.push({id,org:f.org,title:f.title,scheme:f.scheme,status:'eingereicht',ms:[ms(f.m,+f.target,f.unit,+f.amount,f.mode||'voll',f.due)]});
+  log(id,'Antrag eingereicht');ui.drafts={};},
+ propose(c){if(!ui.drafts[c.id+'e']||!ui.drafts[c.id+'s'])return 'Bitte beide Prüfpunkte bestätigen.';c.status='vorgeschlagen';log(c.id,'Antrag geprüft, zur Bewilligung vorgeschlagen')},
+ approve(c){c.status='bewilligt';log(c.id,'Bewilligt (Vier-Augen-Prinzip)')},
+ reject(c){c.status='abgelehnt';log(c.id,'Antrag abgelehnt')},
+ proof(c,m,k,i){const v=ui.drafts[k+'v'];if(v===undefined||v===''||+v<0||!ui.drafts[k+'h'])return 'Bitte Wert eingeben und eine Nachweisdatei wählen.';
+  Object.assign(m,{value:v,file:ui.drafts[k+'f'],hash:ui.drafts[k+'h'],status:'nachweis',note:''});log(c.id,`Nachweis Meilenstein ${i+1}: Wert ${v}, ${m.file}, SHA-256 ${m.hash}`)},
+ check(c,m,k,i){if(![1,2,3].every(n=>ui.drafts[k+'c'+n]))return 'Bitte alle drei Prüfpunkte bestätigen.';if(!payable(m))return 'Zielwert nicht erreicht: nichts zahlbar. Bitte mit Begründung zurückgeben.';
+  m.status='geprueft';m.note=ui.drafts[k+'n']||'';log(c.id,`Meilenstein ${i+1} geprüft, zahlbar ${eur(payable(m))}. ${m.note}`)},
+ release(c,m,k,i){m.status='frei';log(c.id,`Meilenstein ${i+1} freigegeben, ${eur(payable(m))}. ${ui.drafts[k+'n']||''}`)},
+ back(c,m,k,i){const n=(ui.drafts[k+'n']||'').trim();if(!n)return 'Bitte eine Begründung eintragen.';log(c.id,`Meilenstein ${i+1} zurückgegeben (Wert ${m.value}): ${n}`);Object.assign(m,{status:'offen',note:n,value:'',file:'',hash:''});[1,2,3].forEach(x=>delete ui.drafts[k+'c'+x]);['v','f','h','n'].forEach(x=>delete ui.drafts[k+x])},
+ bill(){let n=0;S.cases.forEach(c=>c.ms.forEach((m,i)=>{if(m.status==='frei'){m.status='abgerechnet';n++;log(c.id,`Meilenstein ${i+1} abgerechnet, ${eur(payable(m))}`)}}));if(!n)return 'Nichts abzurechnen.'},
+ reset(){S=seed();ui.drafts={}}
+};
+addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const{role,tab,a,id,i}=b.dataset;say('');
+ if(role)ui.role=role;else if(tab)ui.tab=tab;else if(a){const c=S.cases.find(x=>x.id===id),err=A[a](c,c&&i!==''?c.ms[i]:null,id+'-'+i,+i);if(err)return say(err);save()}render()});
+addEventListener('input',e=>{const k=e.target.dataset.k;if(k)ui.drafts[k]=e.target.type==='checkbox'?e.target.checked:e.target.value});
+addEventListener('change',async e=>{const k=e.target.dataset.file,f=e.target.files?.[0];if(!k||!f)return;
+ const h=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());ui.drafts[k+'f']=f.name;ui.drafts[k+'h']=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('');render()});
+const hot=window.claude?.hot;hot?.snapshot(()=>ui);
+const start=x=>{if(x?.role)ui=x;render()};hot?.ready?hot.ready(start):start(hot?.data);
+</script></body></html>
