@@ -1,11 +1,11 @@
 {
-  "stand": "2026-12-17",
-  "hinweis": "Alle Angebote wie in der Webanwendung (manuelle Startangebote plus automatischer Abruf vom 17.12.2026). Expeditionsreisen für Alleinreisende, Außen-, Balkon- oder Suitenkabine, bis 15.000 € pro Person, Abfahrt ab 20.12.2026 bzw. Terminspanne. Preise sind Doppelbelegung 'ab'-Angaben; Solo-Zuschläge stehen auf den Reiseseiten nicht und sind nicht eingerechnet. Preise können sich ändern.",
+  "stand": "2026-12-23",
+  "hinweis": "Alle Angebote wie in der Webanwendung: manuelle Startangebote plus automatischer Abruf vom 23.12.2026. Am 25.12.2026 war kein neuer Abruf möglich (alle Quellen mit HTTP 403 vom Netzwerk-Proxy abgewiesen), die Angebote wurden nicht erneut geprüft. Expeditionsreisen für Alleinreisende, Außen-, Balkon- oder Suitenkabine (bei einigen Startangeboten Kategorie unbekannt), bis 15.000 € pro Person, Abfahrt ab 28.12.2026 bzw. Terminspanne. Preise sind Doppelbelegung \"ab\"-Angaben; Solo-Zuschläge sind nicht eingerechnet. Preise können sich ändern.",
   "offers": [
     {
       "titel": "West-Europa Kreuzfahrt ab Lissabon bis Hamburg",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "10 Tage Reise",
+      "schiff": "MS Hamburg",
       "abfahrt": "2027-01-04",
       "dauer": 10,
       "kategorie": "Ostsee / Europa",
@@ -15,22 +15,7 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/37396.html",
-      "notiz": "Preise ab: Außen ab 2.134 €, Balkon ab 3.434 €, Suite ab 3.334 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Mexikanische Riviera Kreuzfahrt ab Puntarenas bis Cabo San Lucas",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "8 Tage Reise",
-      "abfahrt": "2027-01-24",
-      "dauer": 8,
-      "kategorie": "Sonstiges",
-      "kabine": "Balkon",
-      "preis": 2500,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38711.html",
-      "notiz": "Preise ab: Balkon ab 2.500 €, Suite ab 3.630 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 04.01. bis 13.01.2027. Preise ab (Doppelbelegung): Außen 2.134 €, Balkon 3.434 €, Suite 3.334 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Südsee ab/bis Papeete",
@@ -45,7 +30,7 @@
       "zuschlag": null,
       "quelle": "s-krz",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/8061.html",
-      "notiz": "Doppelbelegungspreis, Solo-Zuschlag prüfen, Einzeltermine nicht angegeben. Route heute nicht mehr in der Liste"
+      "notiz": "Doppelbelegungspreis, Solo-Zuschlag prüfen, Einzeltermine nicht angegeben. Route beim Abruf am 17.12.2026 nicht mehr in der Liste"
     },
     {
       "titel": "Inselwelten des Nordatlantiks: Schottland – Island",
@@ -100,12 +85,12 @@
       "dauer": 15,
       "kategorie": "Spitzbergen / Arktis",
       "kabine": "Außen",
-      "preis": 4168,
+      "preis": 3909,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/37389.html",
-      "notiz": "Preise ab: Außen ab 4.168 €, Balkon ab 6.843 €, Suite ab 6.629 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar - Februar 2027 (2 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "2 Termine Januar bis Februar 2027. Preise ab (Doppelbelegung): Außen 3.909 €, Balkon 6.409 €, Suite 6.629 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Ostgrönland, Nordlicht & Scoresby Sund",
@@ -153,19 +138,19 @@
       "notiz": "Einzelkabinenzuschlag laut Seite gering oder entfällt"
     },
     {
-      "titel": "Östliche Karibik Kreuzfahrt ab/bis Fort-de-France",
+      "titel": "Kanarische Inseln Kreuzfahrt ab Las Palmas bis Casablanca",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "8 Tage Reise",
-      "abfahrt": "",
-      "dauer": 8,
-      "kategorie": "Sonstiges",
+      "schiff": "Le Champlain",
+      "abfahrt": "2027-01-16",
+      "dauer": 10,
+      "kategorie": "Ostsee / Europa",
       "kabine": "Balkon",
-      "preis": 4610,
+      "preis": 4500,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38387.html",
-      "notiz": "Preise ab: Balkon ab 4.610 €, Suite ab 8.010 € (Doppelbelegung); Mehrere Termine lt. Liste: 2 Termine: 13.01.2027 - 03.02.2027. Solo-Zuschlag auf Seite nicht angegeben."
+      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38382.html",
+      "notiz": "Termin 16.01. bis 25.01.2027. Preise ab (Doppelbelegung): Balkon 4.500 €, Suite 7.930 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Arktisches Norwegen – Expedition unter magischem Nordlicht",
@@ -180,57 +165,27 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/56903.html",
-      "notiz": "Preise ab: Außen ab 4.858 €, Suite ab 7.058 € (Doppelbelegung); Mehrere Termine lt. Liste: Dezember 2026 - März 2029 (29 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "28 Termine Januar 2027 bis März 2029. Preise ab (Doppelbelegung): Außen 4.858 €, Suite 7.058 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Östliche Karibik Kreuzfahrt ab/bis Fort-de-France",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "8 Tage Reise",
+      "schiff": "Le Bougainville",
       "abfahrt": "",
       "dauer": 8,
       "kategorie": "Sonstiges",
       "kabine": "Balkon",
-      "preis": 5110,
+      "preis": 5250,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38386.html",
-      "notiz": "Preise ab: Balkon ab 5.110 €, Suite ab 8.190 € (Doppelbelegung); Mehrere Termine lt. Liste: 5 Termine: 23.12.2026 - 10.02.2027. Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Panama-Kanal Kreuzfahrt ab Cristobal / Colón bis Puntarenas",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "8 Tage Reise",
-      "abfahrt": "2027-01-15",
-      "dauer": 8,
-      "kategorie": "Sonstiges",
-      "kabine": "Balkon",
-      "preis": 5160,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38378.html",
-      "notiz": "Preise ab: Balkon ab 5.160 €, Suite ab 9.610 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Atlantik Kreuzfahrt ab Dakar bis Las Palmas",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "11 Tage Reise",
-      "abfahrt": "2027-01-06",
-      "dauer": 11,
-      "kategorie": "Sonstiges",
-      "kabine": "Balkon",
-      "preis": 5620,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38379.html",
-      "notiz": "Preise ab: Balkon ab 5.620 €, Suite ab 7.890 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "4 Termine 30.12.2026 bis 10.02.2027. Preise ab (Doppelbelegung): Balkon 5.250 €, Suite 7.230 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Mittelamerika Kreuzfahrt ab/bis Puntarenas",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "8 Tage Reise",
+      "schiff": "Le Laperouse",
       "abfahrt": "2026-12-29",
       "dauer": 8,
       "kategorie": "Sonstiges",
@@ -240,22 +195,22 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38731.html",
-      "notiz": "Preise ab: Balkon ab 5.660 €, Suite ab 16.440 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 29.12.2026 bis 05.01.2027. Preise ab (Doppelbelegung): Balkon 5.660 €, Suite 16.440 €. Solo-Zuschlag nicht angegeben."
     },
     {
-      "titel": "Kanarische Inseln Kreuzfahrt ab Las Palmas bis Casablanca",
+      "titel": "Indischer Ozean Reise: Kreuzfahrt ab Victoria",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "Le Champlain",
-      "abfahrt": "2027-01-16",
-      "dauer": 10,
-      "kategorie": "Ostsee / Europa",
+      "schiff": "Le Dumont d' Urville",
+      "abfahrt": "2027-01-15",
+      "dauer": 9,
+      "kategorie": "Sonstiges",
       "kabine": "Balkon",
-      "preis": 5780,
+      "preis": 6150,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38382.html",
-      "notiz": "Preise ab: Balkon ab 5.780 €, Suite ab 7.930 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38392.html",
+      "notiz": "Termin 15.01. bis 23.01.2027. Preise ab (Doppelbelegung): Balkon 6.150 €, Suite 13.900 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Indischer Ozean Kreuzfahrt: Reise ab Victoria",
@@ -270,67 +225,22 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/60616.html",
-      "notiz": "Preise ab: Balkon ab 6.150 €, Suite ab 10.340 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar - Januar 2027 (2 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "2 Termine im Januar 2027. Preise ab (Doppelbelegung): Balkon 6.150 €, Suite 10.340 €. Solo-Zuschlag nicht angegeben."
     },
     {
-      "titel": "Südostasien Kreuzfahrt ab Hongkong bis Singapur",
+      "titel": "Mittelamerika Kreuzfahrt ab/bis Puntarenas (Le Bellot)",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "15 Tage Reise",
-      "abfahrt": "",
-      "dauer": 15,
-      "kategorie": "Sonstiges",
-      "kabine": "Suite",
-      "preis": 6500,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/34705.html",
-      "notiz": "Preise ab: Suite ab 6.500 € (Doppelbelegung); Mehrere Termine lt. Liste: 3 Termine: 03.01.2027 - 14.03.2027. Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Südostasien Kreuzfahrt ab Singapur bis Hongkong",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "15 Tage Reise",
-      "abfahrt": "",
-      "dauer": 15,
-      "kategorie": "Sonstiges",
-      "kabine": "Suite",
-      "preis": 6500,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/34697.html",
-      "notiz": "Preise ab: Suite ab 6.500 € (Doppelbelegung); Mehrere Termine lt. Liste: 3 Termine: 17.01.2027 - 05.12.2027. Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Indischer Ozean Reise: Kreuzfahrt ab Victoria",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "Le Dumont d' Urville",
-      "abfahrt": "2027-01-15",
-      "dauer": 9,
+      "schiff": "Le Bellot",
+      "abfahrt": "2026-12-28",
+      "dauer": 8,
       "kategorie": "Sonstiges",
       "kabine": "Balkon",
-      "preis": 6800,
+      "preis": 6230,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38392.html",
-      "notiz": "Preise ab: Balkon ab 6.800 €, Suite ab 13.900 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Kanarische Inseln Kreuzfahrt ab Málaga bis Lissabon",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "MS Hamburg",
-      "abfahrt": "2026-12-22",
-      "dauer": 14,
-      "kategorie": "Ostsee / Europa",
-      "kabine": "Balkon",
-      "preis": 6986,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/61128.html",
-      "notiz": "Preise ab: Balkon ab 6.986 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/62346.html",
+      "notiz": "Termin 28.12.2026 bis 04.01.2027. Preise ab (Doppelbelegung): Balkon 6.230 €, Suite 15.610 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Ostsee Reise: Kreuzfahrt ab Hamburg",
@@ -345,25 +255,10 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/54083.html",
-      "notiz": "Preise ab: Außen ab 7.010 €, Balkon ab 8.010 €, Suite ab 16.390 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 20.01. bis 04.02.2027. Preise ab (Doppelbelegung): Außen 7.010 €, Balkon 8.010 €, Suite 16.390 €. Solo-Zuschlag nicht angegeben."
     },
     {
-      "titel": "Galápagos-Inseln-Expedition – Legendäre Tierwelt & Atemberaubende Landschaft",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "5 Tage Reise",
-      "abfahrt": "2026-12-24",
-      "dauer": 5,
-      "kategorie": "Südamerika",
-      "kabine": "Außen",
-      "preis": 7063,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/57086.html",
-      "notiz": "Preise ab: Außen ab 7.063 €, Suite ab 9.472 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Östliche Karibik Kreuzfahrt ab Marigot bis Pointe-à-Pitre",
+      "titel": "Östliche Karibik Kreuzfahrt ab/bis Pointe-à-Pitre",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
       "schiff": "Le Ponant",
       "abfahrt": "",
@@ -374,38 +269,8 @@
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38370.html",
-      "notiz": "Preise ab: Außen ab 7.200 €, Balkon ab 11.640 €, Suite ab 10.900 € (Doppelbelegung); Mehrere Termine lt. Liste: Dezember 2026 - April 2028 (8 Termine). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Östliche Karibik Kreuzfahrt ab/bis Pointe-à-Pitre",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "8 Tage Reise",
-      "abfahrt": "",
-      "dauer": 8,
-      "kategorie": "Sonstiges",
-      "kabine": "Außen",
-      "preis": 7200,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/43479.html",
-      "notiz": "Preise ab: Außen ab 7.200 €, Balkon ab 11.640 €, Suite ab 9.860 € (Doppelbelegung); Mehrere Termine lt. Liste: 8 Termine: 02.01.2027 - 20.03.2028. Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Östliche Karibik Kreuzfahrt ab/bis Marigot",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "8 Tage Reise",
-      "abfahrt": "",
-      "dauer": 8,
-      "kategorie": "Sonstiges",
-      "kabine": "Außen",
-      "preis": 7200,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/45264.html",
-      "notiz": "Preise ab: Außen ab 7.200 €, Balkon ab 11.640 €, Suite ab 9.860 € (Doppelbelegung); Mehrere Termine lt. Liste: 7 Termine: 16.01.2027 - 03.04.2028. Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "8 Termine 02.01.2027 bis 20.03.2028. Preise ab (Doppelbelegung): Außen 7.200 €, Balkon 11.640 €, Suite 9.860 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Ostsee Reise: Kreuzfahrt ab Hamburg",
@@ -420,27 +285,12 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/53996.html",
-      "notiz": "Preise ab: Außen ab 7.290 €, Balkon ab 11.240 €, Suite ab 16.590 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Panama-Kanal Kreuzfahrt ab Puntarenas bis Cristobal / Colón",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "11 Tage Reise",
-      "abfahrt": "",
-      "dauer": 11,
-      "kategorie": "Sonstiges",
-      "kabine": "Balkon",
-      "preis": 7330,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/56738.html",
-      "notiz": "Preise ab: Balkon ab 7.330 €, Suite ab 12.280 € (Doppelbelegung); Mehrere Termine lt. Liste: 3 Termine: 04.01.2027 - 25.12.2027. Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 05.01. bis 20.01.2027. Preise ab (Doppelbelegung): Außen 7.290 €, Balkon 10.590 €, Suite 16.590 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Galápagos-Inseln – Natur und Tierwelt Expedition",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "5 Tage Reise",
+      "schiff": "Santa Cruz II",
       "abfahrt": "2026-12-28",
       "dauer": 5,
       "kategorie": "Südamerika",
@@ -450,22 +300,37 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/61884.html",
-      "notiz": "Preise ab: Außen ab 7.464 €, Suite ab 9.472 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 28.12.2026 bis 01.01.2027. Preise ab (Doppelbelegung): Außen 7.464 €, Suite 9.472 €. Solo-Zuschlag nicht angegeben."
     },
     {
-      "titel": "West-Europa Kreuzfahrt ab Málaga bis Hamburg",
+      "titel": "Geheimnisvolle Antarktis",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "23 Tage Reise",
-      "abfahrt": "2026-12-22",
-      "dauer": 23,
-      "kategorie": "Ostsee / Europa",
-      "kabine": "Außen",
-      "preis": 7629,
+      "schiff": "Seabourn Pursuit",
+      "abfahrt": "",
+      "dauer": 11,
+      "kategorie": "Antarktis",
+      "kabine": "Suite",
+      "preis": 8038,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/61151.html",
-      "notiz": "Preise ab: Außen ab 7.629 €, Balkon ab 8.929 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/27200.html",
+      "notiz": "18 Termine Februar 2027 bis März 2029. Preis ab Suite 8.038 € (Doppelbelegung). Solo-Zuschlag nicht angegeben."
+    },
+    {
+      "titel": "Afrika Kreuzfahrt ab/bis Dakar",
+      "anbieter": "kreuzfahrten-und-weltreisen.de",
+      "schiff": "Le Champlain",
+      "abfahrt": "2026-12-29",
+      "dauer": 9,
+      "kategorie": "Sonstiges",
+      "kabine": "Balkon",
+      "preis": 8300,
+      "orig": null,
+      "zuschlag": null,
+      "quelle": "auto",
+      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/50701.html",
+      "notiz": "Termin 29.12.2026 bis 06.01.2027. Preise ab (Doppelbelegung): Balkon 8.300 €, Suite 11.480 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Östliche Karibik Kreuzfahrt ab Marigot bis Pointe-à-Pitre",
@@ -480,88 +345,43 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/59437.html",
-      "notiz": "Preise ab: Außen ab 8.300 €, Suite ab 12.020 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 23.01. bis 30.01.2027. Preise ab (Doppelbelegung): Außen 8.300 €, Suite 12.020 €. Solo-Zuschlag nicht angegeben."
     },
     {
-      "titel": "Afrika Kreuzfahrt ab/bis Dakar",
+      "titel": "Polarlicht-Abenteuer Norwegen",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "9 Tage Reise",
-      "abfahrt": "2026-12-29",
-      "dauer": 9,
+      "schiff": "Hanseatic nature",
+      "abfahrt": "",
+      "dauer": 16,
+      "kategorie": "Spitzbergen / Arktis",
+      "kabine": "Außen",
+      "preis": 9170,
+      "orig": null,
+      "zuschlag": null,
+      "quelle": "auto",
+      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/54033.html",
+      "notiz": "6 Termine Februar 2027 bis März 2029. Preise ab (Doppelbelegung): Außen 9.170 €, Balkon 9.890 €, Suite 14.240 €. Solo-Zuschlag nicht angegeben."
+    },
+    {
+      "titel": "Transatlantik Kreuzfahrt ab Bergen bis Montreal",
+      "anbieter": "kreuzfahrten-und-weltreisen.de",
+      "schiff": "Le Commandant Charcot",
+      "abfahrt": "2027-02-02",
+      "dauer": 12,
       "kategorie": "Sonstiges",
       "kabine": "Balkon",
-      "preis": 8300,
+      "preis": 10630,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/50701.html",
-      "notiz": "Preise ab: Balkon ab 8.300 €, Suite ab 11.480 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Östliche Karibik Kreuzfahrt ab Pointe-à-Pitre bis Marigot",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "8 Tage Reise",
-      "abfahrt": "2027-01-09",
-      "dauer": 8,
-      "kategorie": "Sonstiges",
-      "kabine": "Außen",
-      "preis": 8370,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/29254.html",
-      "notiz": "Preise ab: Außen ab 8.370 €, Balkon ab 11.060 €, Suite ab 9.860 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Panama-Kanal Kreuzfahrt ab Puntarenas bis Cristobal / Colón",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "11 Tage Reise",
-      "abfahrt": "2027-01-05",
-      "dauer": 11,
-      "kategorie": "Sonstiges",
-      "kabine": "Balkon",
-      "preis": 8530,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38730.html",
-      "notiz": "Preise ab: Balkon ab 8.530 €, Suite ab 21.390 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Von den Fidschi-Inseln nach Bali",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "21 Tage Reise",
-      "abfahrt": "2027-01-28",
-      "dauer": 21,
-      "kategorie": "Südsee",
-      "kabine": "Außen",
-      "preis": 9600,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38156.html",
-      "notiz": "Preise ab: Außen ab 9.600 €, Balkon ab 12.670 €, Suite ab 17.140 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Südsee Kreuzfahrt ab Papeete bis Lautoka",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "15 Tage Reise",
-      "abfahrt": "2027-01-13",
-      "dauer": 15,
-      "kategorie": "Südsee",
-      "kabine": "Außen",
-      "preis": 10430,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/36412.html",
-      "notiz": "Preise ab: Außen ab 10.430 €, Balkon ab 14.750 €, Suite ab 25.760 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/60864.html",
+      "notiz": "Termin 02.02. bis 13.02.2027. Preise ab (Doppelbelegung): Balkon 10.630 €, Suite 17.120 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Ostsee Kreuzfahrt: Route ab Helsinki bis Kemi",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
       "schiff": "Le Commandant Charcot",
-      "abfahrt": "",
+      "abfahrt": "2027-01-07",
       "dauer": 9,
       "kategorie": "Ostsee / Europa",
       "kabine": "Balkon",
@@ -570,22 +390,7 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/53823.html",
-      "notiz": "Preise ab: Balkon ab 10.780 €, Suite ab 11.240 € (Doppelbelegung); Mehrere Termine lt. Liste: Dezember 2026 - Januar 2027 (2 Termine). Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Südsee Kreuzfahrt: Angebote ab Los Angeles bis Papeete",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "Silver Dawn",
-      "abfahrt": "2027-01-08",
-      "dauer": 23,
-      "kategorie": "Südsee",
-      "kabine": "Suite",
-      "preis": 10850,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/29901.html",
-      "notiz": "Preise ab: Suite ab 10.850 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 07.01. bis 15.01.2027. Preise ab (Doppelbelegung): Balkon 10.780 €, Suite 11.240 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Galápagos Kreuzfahrt: Reise ab Puerto Baquerizo",
@@ -595,12 +400,12 @@
       "dauer": 8,
       "kategorie": "Südamerika",
       "kabine": "Suite",
-      "preis": 10900,
+      "preis": 10950,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/22925.html",
-      "notiz": "Preise ab: Suite ab 10.900 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar 2027 - März 2029 (49 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "47 Termine Januar 2027 bis März 2029. Preis ab Suite 10.950 € (Doppelbelegung). Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Galápagos Kreuzfahrt: Angebote ab Puerto Baquerizo",
@@ -615,12 +420,12 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/7173.html",
-      "notiz": "Preise ab: Suite ab 10.950 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar 2027 - März 2029 (46 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "48 Termine Januar 2027 bis März 2029. Preis ab Suite 10.950 € (Doppelbelegung). Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Südsee Kreuzfahrt ab/bis Papeete",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "15 Tage Reise",
+      "schiff": "Le Jacques Cartier",
       "abfahrt": "",
       "dauer": 15,
       "kategorie": "Südsee",
@@ -630,12 +435,12 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/52970.html",
-      "notiz": "Preise ab: Balkon ab 11.460 €, Suite ab 18.080 € (Doppelbelegung); Mehrere Termine lt. Liste: 2 Termine: 27.12.2026 - 24.01.2027. Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "2 Termine 27.12.2026 bis 24.01.2027. Preise ab (Doppelbelegung): Balkon 11.460 €, Suite 18.080 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Ostsee Kreuzfahrt ab Kemi bis Helsinki",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "9 Tage Reise",
+      "schiff": "Le Commandant Charcot",
       "abfahrt": "",
       "dauer": 9,
       "kategorie": "Ostsee / Europa",
@@ -645,29 +450,14 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/35979.html",
-      "notiz": "Preise ab: Balkon ab 11.480 €, Suite ab 12.290 € (Doppelbelegung); Mehrere Termine lt. Liste: 2 Termine: 30.12.2026 - 23.01.2027. Solo-Zuschlag auf Seite nicht angegeben."
-    },
-    {
-      "titel": "Südsee Kreuzfahrt ab/bis Papeete",
-      "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "15 Tage Reise",
-      "abfahrt": "2027-01-24",
-      "dauer": 15,
-      "kategorie": "Südsee",
-      "kabine": "Balkon",
-      "preis": 11560,
-      "orig": null,
-      "zuschlag": null,
-      "quelle": "auto",
-      "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/38738.html",
-      "notiz": "Preise ab: Balkon ab 11.560 €, Suite ab 28.950 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "2 Termine 30.12.2026 bis 23.01.2027. Preise ab (Doppelbelegung): Balkon 11.480 €, Suite 12.700 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Der weiße Kontinent",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
       "schiff": "Seabourn Venture",
       "abfahrt": "",
-      "dauer": 12,
+      "dauer": 11,
       "kategorie": "Antarktis",
       "kabine": "Suite",
       "preis": 11898,
@@ -675,12 +465,12 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/7593.html",
-      "notiz": "Preise ab: Suite ab 11.898 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar 2027 - Februar 2029 (13 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "13 Termine Januar 2027 bis Februar 2029. Preis ab Suite 11.898 € (Doppelbelegung). Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Panama-Kanal Kreuzfahrt ab Cristobal / Colón bis Puntarenas",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
-      "schiff": "11 Tage Reise",
+      "schiff": "Le Bellot",
       "abfahrt": "2027-01-14",
       "dauer": 11,
       "kategorie": "Sonstiges",
@@ -690,14 +480,14 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/59557.html",
-      "notiz": "Preise ab: Balkon ab 11.950 €, Suite ab 24.630 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 14.01. bis 24.01.2027. Preise ab (Doppelbelegung): Balkon 11.950 €, Suite 24.630 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Auf Entdeckungsreise im Ewigen Eis",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
       "schiff": "Seabourn Pursuit",
       "abfahrt": "",
-      "dauer": 14,
+      "dauer": 13,
       "kategorie": "Antarktis",
       "kabine": "Suite",
       "preis": 12153,
@@ -705,7 +495,7 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/27201.html",
-      "notiz": "Preise ab: Suite ab 12.153 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar 2027 - März 2029 (4 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "4 Termine Januar 2027 bis März 2029. Preis ab Suite 12.153 € (Doppelbelegung). Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Ostsee Reise: Kreuzfahrt ab Helsinki bis Bergen",
@@ -720,14 +510,14 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/36005.html",
-      "notiz": "Preise ab: Balkon ab 12.480 €, Suite ab 12.820 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 23.01. bis 02.02.2027. Preise ab (Doppelbelegung): Balkon 12.480 €, Suite 12.820 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Überwältigende Antarktis",
       "anbieter": "kreuzfahrten-und-weltreisen.de",
       "schiff": "Le Boréal",
       "abfahrt": "",
-      "dauer": 12,
+      "dauer": 11,
       "kategorie": "Antarktis",
       "kabine": "Außen",
       "preis": 12877,
@@ -735,7 +525,7 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/53.html",
-      "notiz": "Preise ab: Außen ab 12.877 €, Balkon ab 13.687 €, Suite ab 20.737 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar 2027 - Februar 2029 (14 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "14 bis 15 Termine Januar 2027 bis Februar 2029. Preise ab (Doppelbelegung): Außen 12.877 €, Balkon 13.687 €, Suite 20.737 €. Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Antarktis Kreuzfahrt ab King George Island bis Puerto Williams",
@@ -750,7 +540,7 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/34677.html",
-      "notiz": "Preise ab: Suite ab 13.213 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar 2027 - März 2028 (11 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "10 Termine Januar 2027 bis März 2028. Preis ab Suite 13.213 € (Doppelbelegung). Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Antarktis-Abenteuer",
@@ -765,7 +555,7 @@
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/8790.html",
-      "notiz": "Preise ab: Suite ab 13.843 € (Doppelbelegung). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "Termin 29.01. bis 11.02.2027. Preis ab Suite 13.843 € (Doppelbelegung). Solo-Zuschlag nicht angegeben."
     },
     {
       "titel": "Antarktis Kreuzfahrt ab Puerto Williams bis King George Island",
@@ -775,12 +565,12 @@
       "dauer": 10,
       "kategorie": "Antarktis",
       "kabine": "Suite",
-      "preis": 14100,
+      "preis": 14650,
       "orig": null,
       "zuschlag": null,
       "quelle": "auto",
       "link": "https://www.kreuzfahrten-und-weltreisen.de/kreuzfahrt-reiseroute/34676.html",
-      "notiz": "Preise ab: Suite ab 14.100 € (Doppelbelegung); Mehrere Termine lt. Liste: Januar 2027 - Februar 2028 (11 Termine). Solo-Zuschlag auf Seite nicht angegeben."
+      "notiz": "11 Termine Januar 2027 bis Februar 2028. Preis ab Suite 14.650 € (Doppelbelegung). Solo-Zuschlag nicht angegeben."
     }
   ]
 }
